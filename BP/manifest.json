@@ -1,0 +1,38 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Chunk Basse",
+    "description": "Ferramentas de exploração estilo Chunkbase. Use a Bússola do Chunk Basse (item muito raro) para acessar o menu.",
+    "uuid": "dc626fbe-ef07-4370-8604-b3453458b051",
+    "version": [1, 2, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "682fcae1-2aef-45da-8546-9c79b1cb1ae2",
+      "version": [1, 2, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "7b4a0d89-d49f-4fac-acff-97afb478986c",
+      "version": [1, 2, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "0aa99c38-5d75-4b01-9196-1c6b0a26ec71",
+      "version": [1, 2, 0]
+    }
+  ]
+}

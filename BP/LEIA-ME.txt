@@ -1,0 +1,29 @@
+CHUNK BASSE v1.2.0
+
+Instalação:
+1. Abra o arquivo .mcaddon no Minecraft Bedrock
+2. Ative o Behavior Pack e o Resource Pack nas configurações do mundo
+
+Como obter o item (MUITO DIFÍCIL):
+Receita na mesa de craft:
+ N N N
+ N R N
+ N N N
+
+N = Lingote de Netherite (8x)
+R = Bússola de Recuperação (Recovery Compass)
+
+Uso:
+Segure a Bússola do Chunk Basse e use (botão direito) para abrir o menu.
+
+Menu organizado por dimensões (estilo Chunkbase):
+- Estruturas Overworld
+- Estruturas Nether
+- Estruturas The End
+- Bioma atual
+- Coordenadas
+- Waypoint
+
+Limitações da API Bedrock:
+Não é possível criar mapa visual preditivo por seed igual ao site Chunkbase.
+O /locate é a melhor ferramenta disponível.

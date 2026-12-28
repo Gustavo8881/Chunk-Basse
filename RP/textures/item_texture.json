@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "chunk_basse",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "chunk_compass": {
+      "textures": "textures/items/chunk_compass"
+    }
+  }
+}

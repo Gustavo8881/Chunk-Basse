@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Chunk Basse Resources",
+    "description": "Texturas e nomes para o Chunk Basse",
+    "uuid": "0aa99c38-5d75-4b01-9196-1c6b0a26ec71",
+    "version": [1, 2, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "4ab7917e-d9bf-42a8-a57c-821b1547dcb9",
+      "version": [1, 2, 0]
+    }
+  ]
+}

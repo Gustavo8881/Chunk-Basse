@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "chunk_basse:chunk_compass"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "NNN",
+      "NRN",
+      "NNN"
+    ],
+    "key": {
+      "N": {
+        "item": "minecraft:netherite_ingot"
+      },
+      "R": {
+        "item": "minecraft:recovery_compass"
+      }
+    },
+    "result": {
+      "item": "chunk_basse:chunk_compass",
+      "count": 1
+    }
+  }
+}
